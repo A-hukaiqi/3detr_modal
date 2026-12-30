@@ -1,5 +1,7 @@
 # 3DETR: An End-to-End Transformer Model for 3D Object Detection
 
+Anindit's Branch of the Implementation
+
 PyTorch implementation and models for **3DETR**.
 
 **3DETR** (**3D** **DE**tection **TR**ansformer) is a simpler alternative to complex hand-crafted 3D detection pipelines.
